@@ -1,0 +1,24 @@
+{
+  "brand": {
+    "tagline": "Customer Relationship Management"
+  },
+  "title": "Welcome Back",
+  "subtitle": "Sign in to your account",
+  "form": {
+    "email": {
+      "label": "Email",
+      "placeholder": "Enter your email"
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "Enter your password"
+    }
+  },
+  "submit": "Sign In",
+  "noAccount": "Don't have an account?",
+  "register": "Register",
+  "toast": {
+    "fillRequired": "Please fill in all required fields",
+    "loginSuccess": "Logged in successfully!"
+  }
+}

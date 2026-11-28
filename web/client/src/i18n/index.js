@@ -14,6 +14,8 @@ import enCareers from '../locales/en/careers.json';
 import enContact from '../locales/en/contact.json';
 import enPartners from '../locales/en/partners.json';
 import enBlog from '../locales/en/blog.json';
+import enLogin from '../locales/en/login.json';
+import enRegister from '../locales/en/register.json';
 
 import esCommon from "../locales/es/common.json";
 import esHome from "../locales/es/home.json";
@@ -27,6 +29,8 @@ import esCareers from '../locales/es/careers.json';
 import esContact from '../locales/es/contact.json';
 import esPartners from '../locales/es/partners.json';
 import esBlog from '../locales/es/blog.json';
+import esLogin from '../locales/es/login.json';
+import esRegister from '../locales/es/register.json';
 
 import frCommon from "../locales/fr/common.json";
 import frHome from "../locales/fr/home.json";
@@ -40,6 +44,8 @@ import frCareers from '../locales/fr/careers.json';
 import frContact from '../locales/fr/contact.json';
 import frPartners from '../locales/fr/partners.json';
 import frBlog from '../locales/fr/blog.json';
+import frLogin from '../locales/fr/login.json';
+import frRegister from '../locales/fr/register.json';
 
 import arCommon from "../locales/ar/common.json";
 import arHome from "../locales/ar/home.json";
@@ -53,6 +59,8 @@ import arCareers from '../locales/ar/careers.json';
 import arContact from '../locales/ar/contact.json';
 import arPartners from '../locales/ar/partners.json';
 import arBlog from '../locales/ar/blog.json';
+import arLogin from '../locales/ar/login.json';
+import arRegister from '../locales/ar/register.json';
 
 import zhCommon from "../locales/zh/common.json";
 import zhHome from "../locales/zh/home.json";
@@ -66,6 +74,8 @@ import zhCareers from '../locales/zh/careers.json';
 import zhContact from '../locales/zh/contact.json';
 import zhPartners from '../locales/zh/partners.json';
 import zhBlog from '../locales/zh/blog.json';
+import zhLogin from '../locales/zh/login.json';
+import zhRegister from '../locales/zh/register.json';
 
 const resources = {
   en: {
@@ -81,6 +91,8 @@ const resources = {
     contact: enContact,
     partners: enPartners,
     blog: enBlog,
+    login: enLogin,
+    register: enRegister,
   },
   es: {
     common: esCommon,
@@ -95,6 +107,8 @@ const resources = {
     contact: esContact,
     partners: esPartners,
     blog: esBlog,
+    login: esLogin,
+    register: esRegister,
   },
   fr: {
     common: frCommon,
@@ -109,6 +123,8 @@ const resources = {
     contact: frContact,
     partners: frPartners,
     blog: frBlog,
+    login: frLogin,
+    register: frRegister,
   },
   ar: {
     common: arCommon,
@@ -123,6 +139,8 @@ const resources = {
     contact: arContact,
     partners: arPartners,
     blog: arBlog,
+    login: arLogin,
+    register: arRegister,
   },
   zh: {
     common: zhCommon,
@@ -137,6 +155,8 @@ const resources = {
     contact: zhContact,
     partners: zhPartners,
     blog: zhBlog,
+    login: zhLogin,
+    register: zhRegister,
   },
 };
 

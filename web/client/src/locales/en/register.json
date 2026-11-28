@@ -1,0 +1,44 @@
+{
+  "brand": {
+    "tagline": "Create your account"
+  },
+  "title": "Register",
+  "subtitle": "Fill in the details below",
+  "form": {
+    "name": {
+      "label": "Full Name",
+      "placeholder": "Enter your name"
+    },
+    "email": {
+      "label": "Email",
+      "placeholder": "Enter your email"
+    },
+    "phone": {
+      "label": "Phone",
+      "placeholder": "+92 XXX XXXXXXX"
+    },
+    "role": {
+      "label": "Account Type",
+      "admin": "Admin",
+      "customer": "Customer",
+      "employee": "Employee"
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "Min 6 characters"
+    },
+    "confirmPassword": {
+      "label": "Confirm Password",
+      "placeholder": "Re-enter password"
+    }
+  },
+  "submit": "Create Account",
+  "haveAccount": "Already have an account?",
+  "signIn": "Sign In",
+  "toast": {
+    "fillRequired": "Please fill in all required fields",
+    "passwordMismatch": "Passwords do not match",
+    "passwordTooShort": "Password must be at least 6 characters",
+    "registerSuccess": "Account created successfully!"
+  }
+}

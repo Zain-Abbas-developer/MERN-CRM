@@ -1,0 +1,44 @@
+{
+  "brand": {
+    "tagline": "أنشئ حسابك"
+  },
+  "title": "إنشاء حساب",
+  "subtitle": "املأ البيانات أدناه",
+  "form": {
+    "name": {
+      "label": "الاسم الكامل",
+      "placeholder": "أدخل اسمك"
+    },
+    "email": {
+      "label": "البريد الإلكتروني",
+      "placeholder": "أدخل بريدك الإلكتروني"
+    },
+    "phone": {
+      "label": "رقم الهاتف",
+      "placeholder": "+92 XXX XXXXXXX"
+    },
+    "role": {
+      "label": "نوع الحساب",
+      "admin": "مسؤول",
+      "customer": "عميل",
+      "employee": "موظف"
+    },
+    "password": {
+      "label": "كلمة المرور",
+      "placeholder": "6 أحرف على الأقل"
+    },
+    "confirmPassword": {
+      "label": "تأكيد كلمة المرور",
+      "placeholder": "أعد إدخال كلمة المرور"
+    }
+  },
+  "submit": "إنشاء الحساب",
+  "haveAccount": "لديك حساب بالفعل؟",
+  "signIn": "تسجيل الدخول",
+  "toast": {
+    "fillRequired": "يرجى ملء جميع الحقول المطلوبة",
+    "passwordMismatch": "كلمتا المرور غير متطابقتين",
+    "passwordTooShort": "يجب أن تكون كلمة المرور 6 أحرف على الأقل",
+    "registerSuccess": "تم إنشاء الحساب بنجاح!"
+  }
+}

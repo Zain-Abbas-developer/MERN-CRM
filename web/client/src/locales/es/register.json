@@ -1,0 +1,44 @@
+{
+  "brand": {
+    "tagline": "Crea tu cuenta"
+  },
+  "title": "Registrarse",
+  "subtitle": "Completa los datos a continuación",
+  "form": {
+    "name": {
+      "label": "Nombre completo",
+      "placeholder": "Ingresa tu nombre"
+    },
+    "email": {
+      "label": "Correo electrónico",
+      "placeholder": "Ingresa tu correo electrónico"
+    },
+    "phone": {
+      "label": "Teléfono",
+      "placeholder": "+92 XXX XXXXXXX"
+    },
+    "role": {
+      "label": "Tipo de cuenta",
+      "admin": "Administrador",
+      "customer": "Cliente",
+      "employee": "Empleado"
+    },
+    "password": {
+      "label": "Contraseña",
+      "placeholder": "Mínimo 6 caracteres"
+    },
+    "confirmPassword": {
+      "label": "Confirmar contraseña",
+      "placeholder": "Vuelve a ingresar la contraseña"
+    }
+  },
+  "submit": "Crear cuenta",
+  "haveAccount": "¿Ya tienes una cuenta?",
+  "signIn": "Iniciar sesión",
+  "toast": {
+    "fillRequired": "Por favor completa todos los campos obligatorios",
+    "passwordMismatch": "Las contraseñas no coinciden",
+    "passwordTooShort": "La contraseña debe tener al menos 6 caracteres",
+    "registerSuccess": "¡Cuenta creada con éxito!"
+  }
+}

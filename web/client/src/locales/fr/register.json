@@ -1,0 +1,44 @@
+{
+  "brand": {
+    "tagline": "Créez votre compte"
+  },
+  "title": "S'inscrire",
+  "subtitle": "Remplissez les informations ci-dessous",
+  "form": {
+    "name": {
+      "label": "Nom complet",
+      "placeholder": "Entrez votre nom"
+    },
+    "email": {
+      "label": "E-mail",
+      "placeholder": "Entrez votre e-mail"
+    },
+    "phone": {
+      "label": "Téléphone",
+      "placeholder": "+92 XXX XXXXXXX"
+    },
+    "role": {
+      "label": "Type de compte",
+      "admin": "Administrateur",
+      "customer": "Client",
+      "employee": "Employé"
+    },
+    "password": {
+      "label": "Mot de passe",
+      "placeholder": "6 caractères minimum"
+    },
+    "confirmPassword": {
+      "label": "Confirmer le mot de passe",
+      "placeholder": "Saisissez à nouveau le mot de passe"
+    }
+  },
+  "submit": "Créer un compte",
+  "haveAccount": "Vous avez déjà un compte ?",
+  "signIn": "Se connecter",
+  "toast": {
+    "fillRequired": "Veuillez remplir tous les champs obligatoires",
+    "passwordMismatch": "Les mots de passe ne correspondent pas",
+    "passwordTooShort": "Le mot de passe doit contenir au moins 6 caractères",
+    "registerSuccess": "Compte créé avec succès !"
+  }
+}

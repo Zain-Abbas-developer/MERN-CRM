@@ -1,0 +1,44 @@
+{
+  "brand": {
+    "tagline": "创建您的账户"
+  },
+  "title": "注册",
+  "subtitle": "请填写以下信息",
+  "form": {
+    "name": {
+      "label": "全名",
+      "placeholder": "请输入您的姓名"
+    },
+    "email": {
+      "label": "电子邮箱",
+      "placeholder": "请输入您的邮箱"
+    },
+    "phone": {
+      "label": "电话号码",
+      "placeholder": "+92 XXX XXXXXXX"
+    },
+    "role": {
+      "label": "账户类型",
+      "admin": "管理员",
+      "customer": "客户",
+      "employee": "员工"
+    },
+    "password": {
+      "label": "密码",
+      "placeholder": "至少 6 个字符"
+    },
+    "confirmPassword": {
+      "label": "确认密码",
+      "placeholder": "请再次输入密码"
+    }
+  },
+  "submit": "创建账户",
+  "haveAccount": "已经有账户了吗？",
+  "signIn": "登录",
+  "toast": {
+    "fillRequired": "请填写所有必填字段",
+    "passwordMismatch": "两次输入的密码不一致",
+    "passwordTooShort": "密码至少需要 6 个字符",
+    "registerSuccess": "账户创建成功！"
+  }
+}

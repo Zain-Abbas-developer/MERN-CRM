@@ -1,0 +1,24 @@
+{
+  "brand": {
+    "tagline": "Gestión de relaciones con clientes"
+  },
+  "title": "Bienvenido de nuevo",
+  "subtitle": "Inicia sesión en tu cuenta",
+  "form": {
+    "email": {
+      "label": "Correo electrónico",
+      "placeholder": "Ingresa tu correo electrónico"
+    },
+    "password": {
+      "label": "Contraseña",
+      "placeholder": "Ingresa tu contraseña"
+    }
+  },
+  "submit": "Iniciar sesión",
+  "noAccount": "¿No tienes una cuenta?",
+  "register": "Registrarse",
+  "toast": {
+    "fillRequired": "Por favor completa todos los campos obligatorios",
+    "loginSuccess": "¡Sesión iniciada con éxito!"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "brand": {
+    "tagline": "客户关系管理"
+  },
+  "title": "欢迎回来",
+  "subtitle": "登录您的账户",
+  "form": {
+    "email": {
+      "label": "电子邮箱",
+      "placeholder": "请输入您的邮箱"
+    },
+    "password": {
+      "label": "密码",
+      "placeholder": "请输入您的密码"
+    }
+  },
+  "submit": "登录",
+  "noAccount": "还没有账户？",
+  "register": "注册",
+  "toast": {
+    "fillRequired": "请填写所有必填字段",
+    "loginSuccess": "登录成功！"
+  }
+}
