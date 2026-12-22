@@ -18,7 +18,7 @@ export default function DealFinancials({ dealId }) {
     fetchFinancials();
   }, [dealId]);
 
-  const fetchFinancials = async () => {
+  async function fetchFinancials() {
     try {
       setLoading(true);
       const [quoteRes, invRes] = await Promise.all([

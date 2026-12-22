@@ -56,7 +56,7 @@ const Chat = () => {
     fetchChats();
   }, []);
 
-  const fetchChats = async () => {
+  async function fetchChats() {
     try {
       const res = await api.get("/chat");
 
